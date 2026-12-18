@@ -124,7 +124,7 @@
   }
 
   function registerButtons(m, compact) {
-    if (!m.register) return `<p class="reg-soon">${compact ? "" : "Free-class "}Registration links coming soon</p>`;
+    if (!m.register) return `<p class="reg-soon">${compact ? "Registration" : "Free-class registration"} links coming soon</p>`;
     return `<div class="reg">
       <a class="btn btn-small btn-lead" href="${esc(m.register.leaders)}" target="_blank" rel="noopener">Leaders: register</a>
       <a class="btn btn-small btn-follow" href="${esc(m.register.followers)}" target="_blank" rel="noopener">Followers: register</a>
@@ -227,6 +227,7 @@
                   return `<div class="gs-cell ${LEVEL[s.level].cls}" role="cell">
                     <span class="lv-tag">${LEVEL[s.level].tag}</span>
                     <span class="gs-when">${t12(s.start)} – ${t12(s.end)}</span>
+                    <span class="gs-room">${esc(s.room)}</span>
                     <p class="gs-title">${esc(s.title)}</p>
                     <p class="gs-who">with ${people(s.teachers)}</p>
                     ${s.creds ? `<p class="gs-creds">${esc(s.creds)}</p>` : ""}
