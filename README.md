@@ -27,6 +27,18 @@ Each week has a shareable link: `index.html#/week/2026-12-22`.
 
 Open `index.html` in a browser, or run `python3 -m http.server` and go to http://localhost:8000.
 
-## Publish (GitHub Pages)
+## Branches & publishing
 
-Repo → Settings → Pages → "Deploy from a branch" → `main` / root. Any static host works (Netlify, Cloudflare Pages, etc.).
+- `main` — day-to-day edits (update `js/data.js` here).
+- `prod` — what's live. GitHub Pages serves this branch.
+
+To publish, bring `prod` up to `main`:
+
+```sh
+git checkout prod && git merge --ff-only main && git push origin prod
+```
+
+(or open a pull request from `main` into `prod` on GitHub and merge it).
+
+One-time setup: Repo → Settings → Pages → Source "Deploy from a branch" → Branch `prod`, folder `/ (root)` → Save.
+The site is then at https://dgarwin.github.io/boogie/

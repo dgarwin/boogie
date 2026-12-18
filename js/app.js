@@ -193,7 +193,7 @@
         <div class="sunburst" aria-hidden="true"></div>
         <div class="wrap">
           <a class="back" href="#schedule">← All Tuesdays</a>
-          <p class="kicker">${esc(m.label)} · ${weekLabel(w)}</p>
+          <p class="kicker">Boogie in Bethesda · ${esc(m.label)} · ${weekLabel(w)}</p>
           <h1 class="wk-date">${esc(fmtLong(w.date))}</h1>
           ${w.theme ? `<p class="wk-theme">${esc(w.theme)}</p>` : ""}
           ${w.highlight ? `<p class="wk-highlight">${esc(w.highlight)}</p>` : ""}

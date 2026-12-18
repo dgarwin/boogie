@@ -81,8 +81,8 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 400; line-height: 1.1; 
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); }
 .brand img { border-radius: 10px; box-shadow: 0 0 14px rgba(201, 75, 255, .55); }
 .brand-text { display: flex; flex-direction: column; line-height: 1; }
-.brand-boogie { font-family: var(--f-display); font-size: 1.7rem; color: var(--purple); text-shadow: 0 0 10px rgba(201, 75, 255, .7); }
-.brand-in { font-family: var(--f-script); font-size: 1.05rem; color: var(--text); }
+.brand-boogie { font-family: var(--f-display); font-size: 2rem; color: var(--purple); text-shadow: 0 0 10px rgba(201, 75, 255, .7); }
+.brand-in { font-family: var(--f-script); font-size: 1.15rem; color: var(--yellow); }
 .nav { margin-left: auto; display: flex; gap: 4px; flex-wrap: wrap; }
 .nav a {
   color: var(--text); text-decoration: none; font-weight: 500; font-size: .95rem;
@@ -124,6 +124,32 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 400; line-height: 1.1; 
 .facts b { font-family: var(--f-display); font-weight: 400; font-size: 1.15rem; color: var(--yellow); }
 .facts span { font-size: .85rem; color: var(--muted); }
 .cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+
+/* Boogie brand lockup in hero */
+.brand-hero { display: flex; align-items: center; gap: 22px; margin: 0 0 .5em; }
+.hero-logo {
+  width: clamp(96px, 13vw, 150px); height: auto; border-radius: 20px; flex: none;
+  box-shadow: 0 0 0 3px #000, 0 0 30px rgba(201, 75, 255, .8), 0 0 70px rgba(201, 75, 255, .4);
+  animation: flicker 6s infinite;
+}
+.bh-text { display: flex; flex-direction: column; line-height: .9; }
+.bh-boogie {
+  font-family: var(--f-display); font-size: clamp(4rem, 11vw, 8.2rem); color: #f3d6ff; letter-spacing: .01em;
+  text-shadow: 0 0 6px #fff, 0 0 14px var(--purple), 0 0 30px var(--purple), 0 0 60px var(--magenta), 6px 6px 0 #000;
+  animation: flicker 6s infinite;
+}
+.bh-in { font-family: var(--f-script); font-size: clamp(1.9rem, 4.4vw, 3.2rem); color: var(--yellow); text-shadow: 3px 3px 0 #000; margin: .05em 0 0 .15em; }
+.bh-sub {
+  display: inline-block; font-family: var(--f-display); font-size: clamp(1.15rem, 2.2vw, 1.55rem); text-transform: uppercase; letter-spacing: .08em;
+  background: var(--magenta); color: #fff; border: 3px solid #000; box-shadow: 5px 5px 0 #000; padding: .35em .8em; border-radius: 10px;
+  transform: rotate(-1.5deg); margin: 0 0 1.1em;
+}
+.bh-sub span { color: var(--yellow); }
+@keyframes flicker {
+  0%, 18%, 22%, 25%, 53%, 57%, 100% { opacity: 1; }
+  20%, 24%, 55% { opacity: .78; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-logo, .bh-boogie { animation: none; } }
 
 /* ---------- ticket (this Tuesday) ---------- */
 .ticket {
@@ -389,6 +415,7 @@ section { padding: 64px 0; }
 }
 @media (max-width: 680px) {
   body { font-size: 16px; }
+  .brand-hero { gap: 14px; }
   .announce { font-size: .85rem; }
   .announce-inner { padding: .4em 0; gap: .3em; }
   section { padding: 48px 0; }
