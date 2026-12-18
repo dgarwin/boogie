@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Boogie in Bethesda">
+  <defs>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="14" fill="#0b0710"/>
+  <g filter="url(#glow)" fill="none" stroke="#c94bff" stroke-linecap="round" stroke-linejoin="round">
+    <!-- vertical "Boogie" wordmark, reads bottom to top -->
+    <text x="-178" y="58" transform="rotate(-90)" font-family="'Righteous','Arial Rounded MT Bold',sans-serif"
+          font-size="50" font-weight="700" stroke-width="3" letter-spacing="1">Boogie</text>
+    <!-- disco dancer silhouette outline: one arm up, hip out -->
+    <g transform="translate(-10 2)"><circle cx="134" cy="32" r="12" stroke-width="3.5"/>
+    <path stroke-width="3.5" d="M138 48 L150 54 L166 36 L178 14 L186 16 L176 40 L156 66 L152 86 L148 102 L154 114 L168 140 L174 170 L188 176 L188 184 L164 184 L158 148 L140 120 L134 118 L128 142 L118 162 L106 178 L98 186 L88 184 L92 176 L102 166 L112 140 L118 112 L120 100 L124 86 L124 72 L110 84 L100 98 L92 94 L102 74 L122 54 L130 48 Z"/></g>
+    <!-- "in Bethesda" -->
+    <text x="70" y="-188" transform="rotate(90)" font-family="'Rubik',sans-serif" font-size="13"
+          fill="#c94bff" stroke="none" letter-spacing="1.5">in Bethesda</text>
+  </g>
+</svg>

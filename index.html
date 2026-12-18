@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Boogie in Bethesda · West Coast Swing Tuesday Nights</title>
+  <meta name="description" content="West Coast Swing lessons and social dancing every Tuesday at the Woman's Club of Bethesda. Free first class for brand-new beginners. Over 24 years of WCS fun." />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <meta property="og:title" content="Boogie in Bethesda · West Coast Swing Tuesday Nights" />
+  <meta property="og:image" content="assets/img/free-tuesdays.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Righteous&family=Lobster&family=Monoton&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div id="announce" class="announce" hidden></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand" aria-label="Boogie in Bethesda home">
+        <!-- Swap assets/logo.svg for the original logo file (e.g. assets/logo.png) whenever you have it -->
+        <img src="assets/logo.svg" alt="" width="52" height="52" />
+        <span class="brand-text"><span class="brand-boogie">Boogie</span><span class="brand-in">in Bethesda</span></span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav">
+        <a href="#this-week">This Tuesday</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#new">New to WCS?</a>
+        <a href="#classes">Classes</a>
+        <a href="#prices">Prices</a>
+        <a href="#visit">Visit</a>
+        <a href="#volunteer">Volunteer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ======================= HOME ======================= -->
+    <div id="home-view">
+      <section class="hero" id="top">
+        <div class="sunburst" aria-hidden="true"></div>
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="kicker">*** Boogie Tuesday Events ***</p>
+            <h1>
+              <span class="h1-wcs">West Coast Swing</span>
+              <span class="h1-tue">Tuesday Nights</span>
+            </h1>
+            <p class="lede" data-bind="years"></p>
+            <p class="lede-sm">Always a fun &amp; welcoming dance night — lessons for every level, then social dancing ’til 11:30.</p>
+            <ul class="facts">
+              <li><b>Every Tuesday</b><span>7:30pm – 11:30pm</span></li>
+              <li><b>$15</b><span>lessons + dance</span></li>
+              <li><b>Bethesda, MD</b><span>Woman's Club</span></li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn-hot" href="#new">First class FREE →</a>
+              <a class="btn btn-ghost" href="#schedule">See the schedule</a>
+            </div>
+          </div>
+          <aside id="this-week" class="ticket" aria-live="polite"><!-- filled by app.js --></aside>
+        </div>
+      </section>
+
+      <div class="stars" aria-hidden="true">✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶ ✶</div>
+
+      <section class="quick wrap" aria-label="Quick links">
+        <a class="quick-tile q1" href="#new"><span class="q-big">New?</span><span>Your first class is free</span></a>
+        <a class="quick-tile q2" href="#schedule"><span class="q-big">Who's teaching</span><span>Week-by-week lineups</span></a>
+        <a class="quick-tile q3" href="#prices"><span class="q-big">$15</span><span>Admission &amp; payment</span></a>
+        <a class="quick-tile q4" href="#visit"><span class="q-big">Directions</span><span>Across from NIH</span></a>
+      </section>
+
+      <section class="night wrap" aria-labelledby="night-h">
+        <h2 id="night-h" class="sec-title"><span>How a Tuesday works</span></h2>
+        <ol class="timeline" id="timeline"></ol>
+      </section>
+
+      <section id="schedule" class="schedule" aria-labelledby="sched-h">
+        <div class="wrap">
+          <h2 id="sched-h" class="sec-title"><span>Schedule</span></h2>
+          <p class="sec-sub">Pick a month, then tap any Tuesday for the full lineup — rooms, times, teachers and DJs.</p>
+          <div class="tabs" role="tablist" id="month-tabs"></div>
+          <div id="month-panel"></div>
+        </div>
+      </section>
+
+      <section id="new" class="new wrap" aria-labelledby="new-h">
+        <h2 id="new-h" class="sec-title"><span>New to West Coast Swing?</span></h2>
+        <div class="new-grid">
+          <figure class="photo tilt-l">
+            <img src="assets/img/free-tuesdays.jpg" alt="1st Time FREE Tuesdays — free WCS beginner lesson spots with Kiona, Toan, Aubrey and Lena" loading="lazy" />
+          </figure>
+          <div class="new-copy">
+            <p class="script">1st Time FREE Tuesdays!</p>
+            <p>Every month starts a new 4-week <b>Level 1 “Essential Basics”</b> series. On week 1 we hold <b>5 free leader spots and 5 free follower spots</b> for brand-new dancers.</p>
+            <p>Like it? Keep going with the series as a drop-in for <b>$15/week</b> — that's a 1½-hour lesson, snacks, and the dance social.</p>
+            <div id="series-box" class="series-box"></div>
+            <ol class="steps">
+              <li><b>Pre-register</b> with a leader or follower link (spots are limited).</li>
+              <li><b>Arrive by 7:30pm</b> and head to the Solarium Room.</li>
+              <li><b>Stay for the social</b> — practice what you learned ’til 11:30.</li>
+            </ol>
+            <p class="fine">Not a first-timer? The <b>$40 monthly series special</b> must be bought in week 1 or 2 (no refunds/credits). New dancers can only join the series in weeks 1 &amp; 2; experienced Level 1 dancers are welcome any time.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="classes" class="classes" aria-labelledby="classes-h">
+        <div class="wrap">
+          <h2 id="classes-h" class="sec-title"><span>Classes &amp; Levels</span></h2>
+          <p class="sec-sub">Not sure where you fit? Open a level to see what's covered and what you should know first.</p>
+          <div id="levels" class="levels"></div>
+          <p class="fine" id="levels-disclaimer"></p>
+        </div>
+      </section>
+
+      <section id="prices" class="prices wrap" aria-labelledby="prices-h">
+        <h2 id="prices-h" class="sec-title"><span>Admission</span></h2>
+        <div class="price-grid">
+          <div class="price-card">
+            <h3>Through Dec 2026</h3>
+            <ul id="price-now" class="price-list"></ul>
+          </div>
+          <div class="price-card price-new">
+            <h3>Starting Jan 5, 2027</h3>
+            <ul id="price-2027" class="price-list"></ul>
+            <details class="letter">
+              <summary>A note from Ken</summary>
+              <p id="price-letter"></p>
+            </details>
+          </div>
+          <div class="price-card">
+            <h3>We accept</h3>
+            <ul id="pay" class="pay"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="visit" aria-labelledby="visit-h">
+        <div class="wrap visit-grid">
+          <div>
+            <h2 id="visit-h" class="sec-title left"><span>Find the Boogie</span></h2>
+            <p class="venue" data-bind="venue"></p>
+            <p><a class="addr" data-bind-href="mapsUrl" target="_blank" rel="noopener" data-bind="address"></a></p>
+            <p data-bind="directions"></p>
+            <ul class="rooms">
+              <li><b>Main Ballroom</b> — L-2 and L-3/4 drop-ins, then the dance social</li>
+              <li><b>Solarium Room</b> — Level 1 series and the L-2 practice session</li>
+            </ul>
+            <a class="btn btn-hot" data-bind-href="mapsUrl" target="_blank" rel="noopener">Open in Maps →</a>
+          </div>
+          <div class="map-frame">
+            <iframe title="Map to the Woman's Club of Bethesda" data-bind-src="mapsEmbed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="volunteer" class="volunteer wrap" aria-labelledby="vol-h">
+        <h2 id="vol-h" class="sec-title"><span>Volunteers Needed!</span></h2>
+        <div class="vol-grid">
+          <div>
+            <p>We have weekly-scheduled volunteer openings at Boogie's WCS Tuesdays.</p>
+            <ul id="vol-perks" class="perks"></ul>
+            <p>Interested? Email, Facebook-message Boogie Bethesda, or text Ken.</p>
+            <figure class="photo tilt-r small"><img src="assets/img/volunteers.jpg" alt="Volunteers needed" loading="lazy" /></figure>
+          </div>
+          <ul id="vol-roles" class="roles"></ul>
+        </div>
+      </section>
+
+      <section class="gallery wrap" aria-labelledby="gal-h">
+        <h2 id="gal-h" class="sec-title"><span>The Boogie Crew</span></h2>
+        <div id="gallery" class="gallery-grid"></div>
+      </section>
+    </div>
+
+    <!-- ======================= WEEK DETAIL ======================= -->
+    <div id="week-view" hidden></div>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-grid">
+      <div>
+        <img src="assets/logo.svg" alt="Boogie in Bethesda logo" width="96" height="96" />
+        <p class="script big">See you Tuesday!</p>
+      </div>
+      <div>
+        <h3>Questions?</h3>
+        <p><b data-bind="contactName"></b><br /><span class="muted" data-bind="contactTitle"></span></p>
+        <ul class="contact">
+          <li>✉ <a data-bind-href="mailto" data-bind="email"></a></li>
+          <li>☎ Text <a data-bind-href="phoneHref" data-bind="phone"></a></li>
+          <li>ⓕ <a data-bind-href="facebook" target="_blank" rel="noopener">Boogie Bethesda on Facebook</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Where</h3>
+        <p><span data-bind="venue"></span><br /><a data-bind-href="mapsUrl" target="_blank" rel="noopener" data-bind="address"></a></p>
+        <p class="muted">Every Tuesday · 7:30–11:30pm</p>
+      </div>
+    </div>
+    <p class="wrap copyright">© Boogie in Bethesda · Over 24 years of West Coast Swing Tuesdays</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
